@@ -286,7 +286,10 @@ def export_stats():
         mimetype="application/json",
         headers={"Content-Disposition": 'attachment; filename="edge_detection_stats.json"'},
     )
+ feat/docker-nginx-setup
+=======
 
+ main
 @app.after_request
 def add_uas_header(resp):
     resp.headers["X-UAS-Group"] = os.environ.get("UAS_GROUP", "Kelompok 2505110004")
